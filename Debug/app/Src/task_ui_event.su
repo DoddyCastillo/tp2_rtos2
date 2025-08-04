@@ -1,0 +1,2 @@
+../app/Src/task_ui_event.c:17:13:freeMessageCallback	16	static
+../app/Src/task_ui_event.c:23:6:UiAO_Dispatch	32	static

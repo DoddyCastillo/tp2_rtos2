@@ -1,0 +1,2 @@
+../app/Src/task_button_event.c:20:6:ButtonAO_Init	1
+../app/Src/task_button_event.c:26:6:ButtonAO_RunPeriodic	13

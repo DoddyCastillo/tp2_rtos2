@@ -1,0 +1,2 @@
+../app/Src/config/gpio_config.c:10:13:Enable_GPIO_Clock	4
+../app/Src/config/gpio_config.c:17:6:GPIO_Init_Custom	1

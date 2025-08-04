@@ -1,0 +1,2 @@
+../app/Src/task_led_event.c:29:6:LedAO_Init	8	static
+../app/Src/task_led_event.c:39:6:LedAO_Dispatch	24	static

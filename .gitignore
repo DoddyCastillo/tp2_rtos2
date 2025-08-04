@@ -1,0 +1,4 @@
+./Debug/*
+./active_object*
+./STM32F446RETX*
+./Middlewares/*
